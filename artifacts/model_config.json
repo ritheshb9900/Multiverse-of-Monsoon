@@ -1,0 +1,18 @@
+{
+  "architecture": "SpatiotemporalResUNet",
+  "in_channels": 22,
+  "out_channels": 6,
+  "base_channels": 32,
+  "param_count": 346950,
+  "model_size_mb": 1.32,
+  "epochs": 8,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "best_epoch": 8,
+  "best_val_loss": 0.099387,
+  "total_train_time_s": 1225.37,
+  "train_samples": 5110,
+  "val_samples": 728,
+  "date_trained": "2026-11-26 22:17:01"
+}
